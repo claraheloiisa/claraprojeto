@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio pessoal criado como projeto final da jornada Discover da Rocketseat." />
+  <title>DevLinks Portfolio | Jornada Discover</title>
+
+  <!-- Fonte simples importada do Google Fonts para deixar o visual mais moderno -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cabeçalho fixo com navegação principal -->
+  <header class="header" id="topo">
+    <nav class="nav container">
+      <a href="#home" class="logo" aria-label="Voltar para o início">
+        <span>&lt;/&gt;</span> Discover<span class="logo-detail">folio</span>
+      </a>
+
+      <button class="menu-button" id="menuButton" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-list" id="navList">
+        <li><a href="#home">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#aprendizados">Aprendizados</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <button class="theme-button" id="themeButton" aria-label="Alternar tema">
+        <span id="themeIcon">🌙</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Seção inicial com apresentação -->
+    <section class="hero section" id="home">
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <p class="tag">Projeto final • Rocketseat Discover</p>
+          <h1>Olá, eu sou <span>Clara Heloísa</span>, futuro dev front-end.</h1>
+          <p class="hero-description">
+            Este é um portfólio fictício criado para praticar os conhecimentos de
+            <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>,
+            <strong>Git</strong> e <strong>GitHub</strong> aprendidos durante a jornada Discover.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projetos" class="button primary-button">Ver projetos</a>
+            <a href="#contato" class="button secondary-button">Falar comigo</a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <img src="assets/avatar.svg" alt="Ilustração de um desenvolvedor estudando programação" />
+          <div class="status-card">
+            <span class="status-dot"></span>
+            <p>Disponível para novos aprendizados</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção sobre -->
+    <section class="about section" id="sobre">
+      <div class="container grid-two-columns">
+        <div class="section-heading reveal">
+          <p class="tag">Sobre o projeto</p>
+          <h2>Um portfólio simples, bonito e feito com a base da web.</h2>
+        </div>
+
+        <div class="about-content reveal">
+          <p>
+            A ideia deste projeto é representar uma entrega real de conclusão de curso,
+            mostrando domínio dos fundamentos sem depender de frameworks. O foco está em
+            organização, responsividade, acessibilidade básica e pequenos detalhes de interação.
+          </p>
+          <p>
+            O visual foi inspirado em páginas modernas de tecnologia, com cores em tons de roxo,
+            cartões com bordas suaves e uma experiência agradável tanto no tema escuro quanto no claro.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de habilidades -->
+    <section class="skills section" aria-label="Habilidades estudadas">
+      <div class="container">
+        <div class="section-title reveal">
+          <p class="tag">Minha base</p>
+          <h2>Tecnologias estudadas</h2>
+        </div>
+
+        <div class="skills-list reveal">
+          <article class="skill-card">
+            <span>HTML</span>
+            <p>Estrutura semântica, acessibilidade básica e organização do conteúdo.</p>
+          </article>
+
+          <article class="skill-card">
+            <span>CSS</span>
+            <p>Responsividade, variáveis, animações, flexbox, grid e efeitos visuais.</p>
+          </article>
+
+          <article class="skill-card">
+            <span>JavaScript</span>
+            <p>Manipulação do DOM, eventos, menu mobile, tema e interações simples.</p>
+          </article>
+
+          <article class="skill-card">
+            <span>GitHub</span>
+            <p>Versionamento, repositório remoto, README e publicação com GitHub Pages.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de projetos -->
+    <section class="projects section" id="projetos">
+      <div class="container">
+        <div class="section-title reveal">
+          <p class="tag">Portfólio</p>
+          <h2>Projetos desenvolvidos durante os estudos</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-cover gradient-one">
+              <span>01</span>
+            </div>
+            <div class="project-info">
+              <h3>DevLinks Personalizado</h3>
+              <p>Uma página de links com troca de tema, animações suaves e layout responsivo.</p>
+              <a href="#" aria-label="Ver projeto DevLinks Personalizado">Ver detalhes</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-cover gradient-two">
+              <span>02</span>
+            </div>
+            <div class="project-info">
+              <h3>Landing Page Café Dev</h3>
+              <p>Landing page fictícia para uma cafeteria, criada para praticar seções e cards.</p>
+              <a href="#" aria-label="Ver projeto Landing Page Café Dev">Ver detalhes</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-cover gradient-three">
+              <span>03</span>
+            </div>
+            <div class="project-info">
+              <h3>Lista de Estudos</h3>
+              <p>Pequena aplicação com JavaScript para organizar tarefas e metas de aprendizado.</p>
+              <a href="#" aria-label="Ver projeto Lista de Estudos">Ver detalhes</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de aprendizados -->
+    <section class="learning section" id="aprendizados">
+      <div class="container grid-two-columns">
+        <div class="section-heading reveal">
+          <p class="tag">Evolução</p>
+          <h2>O que aprendi construindo este projeto?</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <span>1</span>
+            <p>Planejar a estrutura de uma página antes de começar a escrever código.</p>
+          </div>
+          <div class="timeline-item">
+            <span>2</span>
+            <p>Usar variáveis CSS para facilitar a troca de tema e manter consistência visual.</p>
+          </div>
+          <div class="timeline-item">
+            <span>3</span>
+            <p>Criar interações simples com JavaScript sem precisar de bibliotecas externas.</p>
+          </div>
+          <div class="timeline-item">
+            <span>4</span>
+            <p>Preparar um projeto para o GitHub com README, commits organizados e GitHub Pages.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de contato -->
+    <section class="contact section" id="contato">
+      <div class="container contact-card reveal">
+        <p class="tag">Contato</p>
+        <h2>Vamos trocar uma ideia sobre tecnologia?</h2>
+        <p>
+          Este projeto é fictício, mas você pode substituir os links abaixo pelos seus perfis reais
+          antes de publicar no GitHub.
+        </p>
+
+        <div class="social-links">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:seuemail@email.com">E-mail</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>Feito com HTML, CSS e JavaScript para a jornada Discover.</p>
+      <a href="#home">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
